@@ -1,0 +1,63 @@
+name: Build and release APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "*.zip"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Extract project from zip
+        run: |
+          ZIP=$(ls ./*.zip 2>/dev/null | head -n 1)
+          if [ -z "$ZIP" ]; then
+            echo "No .zip file found in the repo root"
+            exit 1
+          fi
+          echo "Using $ZIP"
+          unzip -q "$ZIP" -d extracted
+          SETTINGS=$(find extracted -maxdepth 3 -name "settings.gradle.kts" | head -n 1)
+          if [ -z "$SETTINGS" ]; then
+            echo "settings.gradle.kts not found inside the zip"
+            exit 1
+          fi
+          echo "PROJECT_DIR=$(dirname "$SETTINGS")" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.7
+
+      - name: Build debug APK
+        run: |
+          cd "$PROJECT_DIR"
+          gradle assembleDebug
+
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_NUMBER: ${{ github.run_number }}
+          SHA: ${{ github.sha }}
+        run: |
+          TAG="v1.0.$RUN_NUMBER"
+          APK="SimpleLauncher-$TAG.apk"
+          cp "$PROJECT_DIR/app/build/outputs/apk/debug/app-debug.apk" "$APK"
+          gh release create "$TAG" "$APK" \
+            --target "$SHA" \
+            --title "Simple Launcher $TAG" \
+            --notes "Debug APK built from the project zip. Download the .apk, install it, then set Simple Launcher as your Home app."
