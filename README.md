@@ -32,13 +32,8 @@ Get the APK from the [**Releases page**](../../releases).
 The launcher checks for new releases by itself. You can also check and install from Launcher Settings.
 
 
-
-
-
-<img width="1080" height="2400" alt="36566" src="https://github.com/user-attachments/assets/cb7c38a9-bc67-48c0-b710-ae0f3e62948f" />
-<img width="1080" height="2400" alt="36574" src="https://github.com/user-attachments/assets/a170f68f-dc00-40b4-aaa6-b958a0948d9c" />
-
-<img width="1080" height="2400" alt="36570" src="https://github.com/user-attachments/assets/b7794d46-fe8d-4217-9abc-c91db96cf519" />
-<img width="1080" height="2400" alt="36568" src="https://github.com/user-attachments/assets/4640558a-5431-4286-913b-701d85d5649a" />
-<img width="1080" height="2400" alt="36572" src="https://github.com/user-attachments/assets/e8802ba7-6552-43f1-bacf-74b9d388a532" />
-
+<img width="1080" height="2400" alt="36810" src="https://github.com/user-attachments/assets/a4b45482-c477-4ea6-b61d-18d3ca1ed533" />
+<img width="1080" height="2400" alt="36812" src="https://github.com/user-attachments/assets/1701ccd5-de18-45d5-9c18-9459000d83cd" />
+<img width="1080" height="2400" alt="36808" src="https://github.com/user-attachments/assets/15982044-c2cb-4bf9-946e-f60494e4712c" />
+<img width="1080" height="2400" alt="36804" src="https://github.com/user-attachments/assets/58ca19a3-9b1a-4d9d-b1fc-87495b2fae04" />
+<img width="1080" height="2400" alt="36806" src="https://github.com/user-attachments/assets/74b6b82a-3ef1-4f17-8a9b-43e7a70b1be3" />
