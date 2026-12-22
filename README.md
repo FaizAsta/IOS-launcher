@@ -30,7 +30,3 @@ Get the APK from the [**Releases page**](../../releases).
 ## Updates
 
 The launcher checks for new releases by itself. You can also check and install from Launcher Settings.
-
-## Changelog
-
-See [CHANGELOG.md](CHANGELOG.md).
