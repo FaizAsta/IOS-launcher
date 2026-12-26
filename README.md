@@ -38,3 +38,6 @@ The launcher checks for new releases by itself. You can also check and install f
 <img width="1080" height="2400" alt="36808" src="https://github.com/user-attachments/assets/15982044-c2cb-4bf9-946e-f60494e4712c" />
 <img width="1080" height="2400" alt="36804" src="https://github.com/user-attachments/assets/58ca19a3-9b1a-4d9d-b1fc-87495b2fae04" />
 <img width="1080" height="2400" alt="36806" src="https://github.com/user-attachments/assets/74b6b82a-3ef1-4f17-8a9b-43e7a70b1be3" />
+<img width="1080" height="2400" alt="40735" src="https://github.com/user-attachments/assets/c07b60a2-7dee-4b1b-879e-58dfd8390d1e" />
+<img width="1080" height="2400" alt="40731" src="https://github.com/user-attachments/assets/e0f11195-6ecf-47a6-a30b-9d83d660c452" />
+<img width="1080" height="2400" alt="40733" src="https://github.com/user-attachments/assets/046f01bd-9949-4e84-8178-b10c33e41bd3" />
