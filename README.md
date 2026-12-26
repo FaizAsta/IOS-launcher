@@ -17,6 +17,7 @@ Get the APK from the [**Releases page**](../../releases).
 
 ## Requirements
 
+- If you want to run it properly use shizuku without shizuku it gives real time liquid glass and allow other features to work properly!
 - Android 8.0 or newer
 - Android 9 or newer for double-tap screen lock
 - Android 13 or newer for the Liquid Glass effect
