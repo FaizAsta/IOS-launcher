@@ -9,36 +9,89 @@ Project rules
 
 <p align="center">A Liquid Glass home launcher for Android, inspired by iOS 27.</p>
 
-**Tested On Samsung A52s**
 > 🚧 **Work in progress.** Some things may change or not work perfectly yet.
 
-## Download
+**[⬇️ Download the latest APK](../../releases)**
 
-Get the APK from the [**Releases page**](../../releases).
+## ✨ Features
 
-## Requirements
+### Home screen
+- Pages, folders and Android widgets
+- App Library on the last page, with an optional swipe-up app drawer
+- Dock with adjustable size and roundness
+- Notification badges on app icons
+- Double-tap to lock
 
-- If you want to run it properly use shizuku without shizuku it doesn't give real time liquid glass and allow other features to work properly!
-- Android 8.0 or newer
-- Android 9 or newer for double-tap screen lock
-- Android 13 or newer for the Liquid Glass effect
+### Control Center
+- Switches, brightness and volume sliders
+- Music player with cover art
+- "All controls" page
+- Add, move and resize controls
 
-## Setup
+### Notification Center
+- Grouped notification cards with reply and app buttons
+- Swipe sideways to reach Control Center
 
-- **Home app:** press Home, choose Simple Launcher, then Always.
-- **Screen lock (optional):** turn on "Simple Launcher screen lock" in Accessibility.
-- **Glass wallpaper (optional):** allow "All files access", or pick a photo from the edit menu.
+### Lock screen
+- Glass clock with several styles
+- Live weather on the clock: sun, clouds, mist, rain, snow and storm
+- 3D depth effect, wallpaper blur and rain
+- Passcode and fingerprint button
 
-## Updates
+## 🎨 UI and design
+- Three styles: **Solid colour**, **Blur** or **Liquid Glass**
+- Light and dark mode
+- Fluid spring animations
+- Card-style Settings and pop-ups
+- Five icon styles, plus your phone's own icons
+- Photo, live video and built-in wallpapers
+- iOS-style volume slider
 
-The launcher checks for new releases by itself. You can also check and install from Launcher Settings.
+## 📲 Install
+1. Download the APK from [Releases](../../releases).
+2. Open it and allow installing from that source.
+3. Press **Home**, choose **Simple Launcher**, then **Always**.
+4. Follow the setup guide.
 
+## 👆 How to use
 
-<img width="1080" height="2400" alt="36810" src="https://github.com/user-attachments/assets/a4b45482-c477-4ea6-b61d-18d3ca1ed533" />
-<img width="1080" height="2400" alt="36812" src="https://github.com/user-attachments/assets/1701ccd5-de18-45d5-9c18-9459000d83cd" />
-<img width="1080" height="2400" alt="36808" src="https://github.com/user-attachments/assets/15982044-c2cb-4bf9-946e-f60494e4712c" />
-<img width="1080" height="2400" alt="36804" src="https://github.com/user-attachments/assets/58ca19a3-9b1a-4d9d-b1fc-87495b2fae04" />
-<img width="1080" height="2400" alt="36806" src="https://github.com/user-attachments/assets/74b6b82a-3ef1-4f17-8a9b-43e7a70b1be3" />
-<img width="1080" height="2400" alt="40735" src="https://github.com/user-attachments/assets/c07b60a2-7dee-4b1b-879e-58dfd8390d1e" />
-<img width="1080" height="2400" alt="40731" src="https://github.com/user-attachments/assets/e0f11195-6ecf-47a6-a30b-9d83d660c452" />
-<img width="1080" height="2400" alt="40733" src="https://github.com/user-attachments/assets/046f01bd-9949-4e84-8178-b10c33e41bd3" />
+- **Open Control Center:** swipe down from the top right
+- **Open Notification Center:** swipe down on the left side of Home
+- **Open App Library:** swipe to the last page
+- **Edit Home Screen:** touch and hold an app, then choose Edit Home Screen
+- **Make a folder:** drag one app onto another
+- **Add widgets or change wallpaper:** in edit mode, tap **+**
+- **Lock the phone:** double-tap empty space
+- **Edit Control Center:** hold empty space in it, or tap **+**
+- **Open the large music player:** hold the music box in Control Center
+- **Change the clock style:** hold the lock screen clock
+- **Turn on weather effects:** lock screen editor, then **Weather**
+- **Change settings:** open **Launcher Settings**
+
+## 📋 Requirements
+
+- **Android 8.0+:** The launcher
+- **Android 9+:** Double-tap to lock
+- **Android 12+:** Blur behind Notification Center
+- **Android 13+:** Liquid Glass
+
+### Permissions (turn on what you use)
+
+- **Accessibility ("Simple Launcher controls"):** Switches, screen lock, panels inside apps
+- **Notification access:** Notification Center, badges, music
+- **Location and internet:** Live weather
+- **All files access:** Glass effect on your current wallpaper
+- **Notifications:** Update alerts
+
+### Optional extras
+- **[Shizuku](https://shizuku.rikka.app/):** live glass inside apps and more reliable controls
+- **Gyroscope:** depth wallpaper
+
+## 🛠️ Build from source
+- JDK 17
+- Android SDK 34
+- Gradle 8.7
+
+## 📝 More
+- [Changelog](CHANGELOG.md)
+- Weather data by [Open-Meteo](https://open-meteo.com/)
