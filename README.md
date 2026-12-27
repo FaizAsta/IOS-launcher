@@ -92,6 +92,7 @@ Project rules
 - Android SDK 34
 - Gradle 8.7
 
-## 📝 More
-- [Changelog](CHANGELOG.md)
-- Weather data by [Open-Meteo](https://open-meteo.com/)
+<img width="1080" height="2400" alt="40537" src="https://github.com/user-attachments/assets/9a7f43b3-2225-45d7-9870-b0a118c6cd65" />
+<img width="1080" height="2400" alt="40583" src="https://github.com/user-attachments/assets/5c12b62f-0fbf-4ff7-b5ba-320ed64bbddc" />
+<img width="1080" height="2400" alt="40598" src="https://github.com/user-attachments/assets/7b551a3b-456f-42bd-a464-a0578ebf2d04" />
+<img width="1080" height="2400" alt="41132" src="https://github.com/user-attachments/assets/6f7569b7-ba0e-4a24-b4b6-e24e3074cf49" />
