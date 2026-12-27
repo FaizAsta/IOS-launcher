@@ -9,6 +9,7 @@ Project rules
 
 <p align="center">A Liquid Glass home launcher for Android, inspired by iOS 27.</p>
 
+**Tested On Samsung A52s**
 > 🚧 **Work in progress.** Some things may change or not work perfectly yet.
 
 ## Download
