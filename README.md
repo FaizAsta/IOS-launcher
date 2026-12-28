@@ -96,3 +96,5 @@ Project rules
 <img width="1080" height="2400" alt="40583" src="https://github.com/user-attachments/assets/5c12b62f-0fbf-4ff7-b5ba-320ed64bbddc" />
 <img width="1080" height="2400" alt="40598" src="https://github.com/user-attachments/assets/7b551a3b-456f-42bd-a464-a0578ebf2d04" />
 <img width="1080" height="2400" alt="41132" src="https://github.com/user-attachments/assets/6f7569b7-ba0e-4a24-b4b6-e24e3074cf49" />
+<img width="1080" height="2400" alt="41762" src="https://github.com/user-attachments/assets/1550b876-9125-405d-81bf-50b61a8f47b7" />
+
