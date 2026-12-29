@@ -92,9 +92,10 @@ Project rules
 - Android SDK 34
 - Gradle 8.7
 
-<img width="1080" height="2400" alt="40537" src="https://github.com/user-attachments/assets/9a7f43b3-2225-45d7-9870-b0a118c6cd65" />
+<img width="1080" height="2400" alt="42336" src="https://github.com/user-attachments/assets/36bb21cd-e92b-475b-8cca-3ccea213ae48" />
+
 <img width="1080" height="2400" alt="40583" src="https://github.com/user-attachments/assets/5c12b62f-0fbf-4ff7-b5ba-320ed64bbddc" />
 <img width="1080" height="2400" alt="40598" src="https://github.com/user-attachments/assets/7b551a3b-456f-42bd-a464-a0578ebf2d04" />
 <img width="1080" height="2400" alt="41132" src="https://github.com/user-attachments/assets/6f7569b7-ba0e-4a24-b4b6-e24e3074cf49" />
 <img width="1080" height="2400" alt="41762" src="https://github.com/user-attachments/assets/1550b876-9125-405d-81bf-50b61a8f47b7" />
-
+<img width="1080" height="2400" alt="42334" src="https://github.com/user-attachments/assets/5988d2b7-c708-4757-af97-73b5343ad4b1" />
